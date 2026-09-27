@@ -14,6 +14,8 @@ import json
 import sys
 from typing import Dict, List, Tuple
 
+import utils.transport
+import utils.session
 def load_benchmarks(filepath: str) -> Dict[str, Dict[str, int]]:
     """Load benchmark JSON array into a dict keyed by benchmark name."""
     with open(filepath, 'r') as f:
